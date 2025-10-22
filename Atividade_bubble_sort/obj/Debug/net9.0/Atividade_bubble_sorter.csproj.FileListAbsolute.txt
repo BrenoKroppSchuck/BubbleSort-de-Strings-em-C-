@@ -1,0 +1,14 @@
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\bin\Debug\net9.0\Atividade_bubble_sorter.exe
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\bin\Debug\net9.0\Atividade_bubble_sorter.deps.json
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\bin\Debug\net9.0\Atividade_bubble_sorter.runtimeconfig.json
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\bin\Debug\net9.0\Atividade_bubble_sorter.dll
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\bin\Debug\net9.0\Atividade_bubble_sorter.pdb
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\obj\Debug\net9.0\Atividade_bubble_sorter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\obj\Debug\net9.0\Atividade_bubble_sorter.AssemblyInfoInputs.cache
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\obj\Debug\net9.0\Atividade_bubble_sorter.AssemblyInfo.cs
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\obj\Debug\net9.0\Atividade_bubble_sorter.csproj.CoreCompileInputs.cache
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\obj\Debug\net9.0\Atividade_bubble_sorter.dll
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\obj\Debug\net9.0\refint\Atividade_bubble_sorter.dll
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\obj\Debug\net9.0\Atividade_bubble_sorter.pdb
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\obj\Debug\net9.0\Atividade_bubble_sorter.genruntimeconfig.cache
+C:\Users\433946\Downloads\Nova pasta\Atividade_bubble_sort\obj\Debug\net9.0\ref\Atividade_bubble_sorter.dll
